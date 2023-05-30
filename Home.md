@@ -9,5 +9,6 @@ https://github.com/thaythay21/cadernojava/blob/main/variaveis.java
 https://github.com/thaythay21/cadernojava/blob/main/main.kt
 
 ## 4- Operadores de matemáticos Kotlin
+https://github.com/thaythay21/cadernojava/blob/main/main%20(2).kt
 
 ## 5- Condição if else kotlin
