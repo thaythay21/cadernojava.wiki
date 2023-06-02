@@ -13,3 +13,13 @@ https://github.com/thaythay21/cadernojava/blob/main/main%20(2).kt
 
 ## 5- Condição if else kotlin
 https://github.com/thaythay21/cadernojava/blob/main/main%20(3).kt
+
+
+
+
+
+
+
+***
+## 8-Metodojava
+https://github.com/thaythay21/cadernojava/blob/main/Metodojava
