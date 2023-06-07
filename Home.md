@@ -28,3 +28,4 @@ https://github.com/thaythay21/cadernojava/blob/main/Metodojava
 https://github.com/thaythay21/cadernojava/blob/main/variaveisbooleana.kt
 
 ## 11-Funções kotlin (passando parâmetros e retornando
+https://github.com/thaythay21/cadernojava/blob/main/funcoes3k.kt
