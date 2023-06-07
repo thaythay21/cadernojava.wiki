@@ -23,3 +23,6 @@ https://github.com/thaythay21/cadernojava/blob/main/main%20(3).kt
 ***
 ## 8-Metodojava
 https://github.com/thaythay21/cadernojava/blob/main/Metodojava
+
+## 10-Funções kotlin
+https://github.com/thaythay21/cadernojava/blob/main/funcoes3k.kt
