@@ -25,4 +25,4 @@ https://github.com/thaythay21/cadernojava/blob/main/main%20(3).kt
 https://github.com/thaythay21/cadernojava/blob/main/Metodojava
 
 ## 10-Funções kotlin
-https://github.com/thaythay21/cadernojava/blob/main/funcoes3k.kt
+https://github.com/thaythay21/cadernojava/blob/main/variaveisbooleana.kt
