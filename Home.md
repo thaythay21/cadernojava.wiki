@@ -35,3 +35,14 @@ https://github.com/thaythay21/cadernojava/blob/main/funcoes3k.kt
 
 ## 12-Classe e metodo kotlin
 https://github.com/thaythay21/cadernojava/blob/main/Classe%20e%20metodo%20kotlin
+
+
+
+
+
+
+
+
+
+
+14 - ATV 16 - raízes equação
