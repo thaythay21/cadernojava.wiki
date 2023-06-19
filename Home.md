@@ -46,3 +46,4 @@ https://github.com/thaythay21/cadernojava/blob/main/Classe%20e%20metodo%20kotlin
 
 
 14 - ATV 16 - raízes equação
+https://github.com/thaythay21/cadernojava/blob/main/equa%C3%A7%C3%A3ok.kt
