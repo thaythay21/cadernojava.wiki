@@ -27,6 +27,10 @@ https://github.com/thaythay21/cadernojava/blob/main/Classes%20em%20java
 ## 8-Metodojava
 https://github.com/thaythay21/cadernojava/blob/main/Metodojava
 
+## 9-Variaveis booleana kotlin
+https://github.com/thaythay21/cadernojava/blob/main/variaveisbooleana.kt
+
+
 ## 10-Funções kotlin
 https://github.com/thaythay21/cadernojava/blob/main/variaveisbooleana.kt
 
