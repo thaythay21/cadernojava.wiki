@@ -17,13 +17,9 @@ https://github.com/thaythay21/cadernojava/blob/main/main%20(3).kt
 ## 6- Classes em java
 https://github.com/thaythay21/cadernojava/blob/main/Classes%20em%20java
 
+## 7- Classes em java
+https://github.com/thaythay21/cadernojava/blob/main/Classes.java
 
-
-
-
-
-
-***
 ## 8-Metodojava
 https://github.com/thaythay21/cadernojava/blob/main/Metodojava
 
